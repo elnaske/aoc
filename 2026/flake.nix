@@ -53,7 +53,7 @@
             ocamlPackages.ocaml-lsp
 
             # Scheme
-            mitscheme
+	    gauche
 
             # Ada
             gnat
