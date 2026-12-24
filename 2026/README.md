@@ -18,7 +18,7 @@ Note that I didn't complete both parts for each day due to time constraints (i.e
 | 4 | [Haskell](./04-haskell/) | 1990 | A little (see 2025) | ** |
 | 5 | [Python](./05-python/) | 1991 | Yes | ** |
 | 6 | [Lua](./06-lua/) | 1993 | A little (for Neovim) | ** |
-| 7 | [OCaml](./07-ocaml/) | 1996 | No | * |
+| 7 | [OCaml](./07-ocaml/) | 1996 | A little (see 2025) | * |
 | 8 | [D](./08-d/) | 2001 | No | ** |
 | 9 | [Go](./09-go/) | 2009 | No | * |
 | 10 | [Rust](./10-rust/) | 2015 | Yes | ** |
